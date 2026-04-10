@@ -7,6 +7,7 @@
 </head>
 <body>
     <h1>Seleções:</h1>
+    <p><a href="index.php?action=novo"> Adicionar nova seleção ➕</a></p>
     <table border=1>
         <thead>
             <tr>
@@ -17,16 +18,15 @@
             </tr>
         </thead>
         <tbody>
-            <?php foreach ($selecoes as $selecao):?>
-            <tr>
-                <td><?= htmlspecialchars($selecao['nome'])?></td>
-                <td><?= htmlspecialchars($selecao['grupo'])?></td>
-                <td><?= htmlspecialchars($selecao['titulos'])?></td>
-                <td><?= htmlspecialchars($selecao['data_criacao'])?></td>
-            </tr>
+            <?php foreach ($times as $time): ?>
+                <tr>
+                    <td><?= htmlspecialchars($time['nome'])?></td>
+                    <td><?= htmlspecialchars($time['grupo'])?></td>
+                    <td><?= htmlspecialchars($time['titulos'])?></td>
+                    <td><?= htmlspecialchars($time['data_criacao'])?></td>
+                </tr>
             <?php endforeach; ?>
         </tbody>
     </table>
-    <p><a href="index.php?action=novo"> Adicionar nova seleção ➕</a></p>
 </body>
 </html>

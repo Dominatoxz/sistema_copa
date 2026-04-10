@@ -7,7 +7,7 @@
 </head>
 <body>
     <h1>Nova Seleção:</h1>
-    <form action="post" action="novo">
+    <form method="post" action="index.php?action=novo">
         <p>
             <label>Nome:</label>
             <input type="text" name="nome" required>
